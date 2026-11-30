@@ -106,7 +106,6 @@ The lowest satisfaction rating has the highest attrition proportion, while the h
 
 ## Project Structure
 
-```text
 HR_Analytics_Employee_Attrition/
 ├── README.md
 ├── requirements.txt
@@ -117,3 +116,26 @@ HR_Analytics_Employee_Attrition/
 ├── notebooks/
 ├── powerbi/
 └── docs/
+
+## How to Reproduce the Analysis
+1. Download the dataset from Kaggle.
+2. Import the CSV file into PostgreSQL using the table name wa_fn_usec.
+3. Execute the SQL scripts in numerical order.
+4. Export the analytical view vw_hr_analytics to data/hr_analytics.csv.
+5. Install the Python dependencies listed in requirements.txt.
+6. Run the Jupyter notebooks in numerical order.
+7. Open the Power BI project files and review the dashboard.
+More detailed instructions are available in the data/, powerbi/, and docs/ folders.
+Limitations
+- The dataset is synthetic and does not represent actual company records.
+- The analysis is cross-sectional, not longitudinal.
+- Attrition rates represent the proportion of employees marked as having left within the dataset, not annual turnover.
+- The analysis identifies associations and patterns, not causal relationships.
+- Some employee segments have relatively small sample sizes and should be interpreted cautiously.
+
+## Author
+## Nicolas Rivera
+Business Administration graduate | Aspiring Data Analyst
+
+## Skills demonstrated: 
+SQL, PostgreSQL, Python, Pandas, Statistical Analysis, Power BI, DAX, and Data Visualization.
