@@ -104,19 +104,6 @@ The lowest satisfaction rating has the highest attrition proportion, while the h
 4. **Monitor employee satisfaction:** Use regular feedback mechanisms to identify potential issues before they contribute to employee departures.
 5. **Conduct further analysis:** Combine these findings with additional HR data to investigate possible explanations and validate patterns over time.
 
-## Project Structure
-
-HR_Analytics_Employee_Attrition/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── PUBLISH_CHECKLIST.md
-├── data/
-├── sql/
-├── notebooks/
-├── powerbi/
-└── docs/
-
 ## How to Reproduce the Analysis
 1. Download the dataset from Kaggle.
 2. Import the CSV file into PostgreSQL using the table name wa_fn_usec.
