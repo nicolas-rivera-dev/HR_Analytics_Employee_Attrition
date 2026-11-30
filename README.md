@@ -121,7 +121,7 @@ Limitations
 - Some employee segments have relatively small sample sizes and should be interpreted cautiously.
 
 ## Author
-## Nicolas Rivera
+Nicolas Rivera
 Data Analyst
 
 ## Skills demonstrated: 
