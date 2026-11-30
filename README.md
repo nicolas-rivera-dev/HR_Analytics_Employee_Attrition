@@ -121,8 +121,7 @@ Limitations
 - Some employee segments have relatively small sample sizes and should be interpreted cautiously.
 
 ## Author
-Nicolas Rivera
-Data Analyst
+Nicolas Rivera - Data Analyst
 
 ## Skills demonstrated: 
 SQL, PostgreSQL, Python, Pandas, Statistical Analysis, Power BI, DAX, and Data Visualization.
