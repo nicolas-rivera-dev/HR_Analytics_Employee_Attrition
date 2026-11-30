@@ -135,7 +135,7 @@ Limitations
 
 ## Author
 ## Nicolas Rivera
-Business Administration graduate | Aspiring Data Analyst
+Data Analyst
 
 ## Skills demonstrated: 
 SQL, PostgreSQL, Python, Pandas, Statistical Analysis, Power BI, DAX, and Data Visualization.
