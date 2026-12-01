@@ -8,6 +8,9 @@ The objective is to identify workforce segments with higher attrition rates, exp
 
 The project follows an end-to-end data analytics workflow, combining SQL, Python, statistical analysis, and Power BI.
 
+<img width="975" height="549" alt="image" src="https://github.com/user-attachments/assets/1ebb1390-7275-4765-9989-0b15466b3c13" />
+<img width="981" height="534" alt="image" src="https://github.com/user-attachments/assets/f3e187b6-babe-4b79-b480-eca10cea5ece" />
+
 ## Business Problem
 
 Employee attrition can affect organizational performance, workforce stability, recruitment costs, and operational continuity.
